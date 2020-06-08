@@ -1,5 +1,6 @@
-Token drop multipliers(Permissions):
-Mobs:
+**Token drop multipliers(Permissions):**
+
+Mob:
  - BeastTokens.mob.multiplier.10percent
  - BeastTokens.mob.multiplier.50percent
  - BeastTokens.mob.multiplier.double
