@@ -1,25 +1,25 @@
-**Token drop multipliers(Permissions):**
+**Token drop booster(Permissions):**
 
 Mob:
- - BeastTokens.mob.multiplier.10percent
- - BeastTokens.mob.multiplier.50percent
- - BeastTokens.mob.multiplier.double
- - BeastTokens.mob.multiplier.150percent
- - BeastTokens.mob.multiplier.triple
- - BeastTokens.mob.multiplier.quadruple
+ - BeastTokens.mob.booster.10percent
+ - BeastTokens.mob.booster.50percent
+ - BeastTokens.mob.booster.double
+ - BeastTokens.mob.booster.150percent
+ - BeastTokens.mob.booster.triple
+ - BeastTokens.mob.booster.quadruple
 
 Farming:
- - BeastTokens.farming.multiplier.10percent
- - BeastTokens.farming.multiplier.50percent
- - BeastTokens.farming.multiplier.double
- - BeastTokens.farming.multiplier.150percent
- - BeastTokens.farming.multiplier.triple
- - BeastTokens.farming.multiplier.quadruple
+ - BeastTokens.farming.booster.10percent
+ - BeastTokens.farming.booster.50percent
+ - BeastTokens.farming.booster.double
+ - BeastTokens.farming.booster.150percent
+ - BeastTokens.farming.booster.triple
+ - BeastTokens.farming.booster.quadruple
 
 Block:
- - BeastTokens.block.multiplier.10percent
- - BeastTokens.block.multiplier.50percent
- - BeastTokens.block.multiplier.double
- - BeastTokens.block.multiplier.150percent
- - BeastTokens.block.multiplier.triple
- - BeastTokens.block.multiplier.quadruple
+ - BeastTokens.block.booster.10percent
+ - BeastTokens.block.booster.50percent
+ - BeastTokens.block.booster.double
+ - BeastTokens.block.booster.150percent
+ - BeastTokens.block.booster.triple
+ - BeastTokens.block.booster.quadruple
