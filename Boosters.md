@@ -6,6 +6,7 @@ Mobs:
  - BeastTokens.mob.multiplier.150percent
  - BeastTokens.mob.multiplier.triple
  - BeastTokens.mob.multiplier.quadruple
+
 Farming:
  - BeastTokens.farming.multiplier.10percent
  - BeastTokens.farming.multiplier.50percent
@@ -13,6 +14,7 @@ Farming:
  - BeastTokens.farming.multiplier.150percent
  - BeastTokens.farming.multiplier.triple
  - BeastTokens.farming.multiplier.quadruple
+
 Block:
  - BeastTokens.block.multiplier.10percent
  - BeastTokens.block.multiplier.50percent
